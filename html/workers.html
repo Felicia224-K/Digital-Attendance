@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WORKERS</title>
+    <link rel="stylesheet" href="../stylesheet/workers.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">Ghana Integrated Iron and Steel Development Corporation</a>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <link href="workers.html"><li><a href="#">Workers</a></li>
+            <li><a href="visitors.html">Visitors</a></li>
+            <li><a href="letters.html">Letters</a></li>
+        </ul>
+    </nav>
+    <form id="timeForm" onsubmit="return false;">
+        <button class="cvs" id="exportCsvBtn" type="button">Export CSV  </button>
+        <button class="editing" id="toggleDeleteBtn" type="button" >Enable Editing</button>
+        <h1> Workplace Time Registration</h1>
+
+        <label for="name">Full Name</label> <br>
+        <input id="nameInput" type="text" placeholder="Enter your name" required> <br>
+        <button id="clockInBtn" type="button" class="clockIn" onclick="handleClockIn()">Clock In</button><br>
+        <button id="clockOutBtn" type="button" class="clockOut" onclick="handleClockOut()">Clock Out</button>
+
+        <h2>Worker's Record</h2>
+        <table id="recordsTable">
+            <thead>
+                <tr>
+                  <th>Name</th>
+                  <th> Time-In</th>
+                  <th>Time-Out</th>
+                  <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="recordsBody"></tbody>
+        </table>
+
+        <select id="daySelector"></select>
+
+    </form>
+
+    <script src="../javascript/script.js"></script>
+    <script src="../javascript/workers.js"></script>
+</body>
+</html>

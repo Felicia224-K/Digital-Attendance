@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letters</title>
+    <link rel="stylesheet" href="../stylesheet/letters.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">Ghana Integrated Iron and Steel Development Corporation</a>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="workers.html"><li>Workers</a></li>
+            <li><a href="visitors.html">Visitors</a></li>
+            <li><a href="letters.html">Letters</a></li>
+        </ul>
+    </nav>
+    <form id="letterForm" onsubmit="return false;">
+        <button class="cvs" id="exportCsvBtn" type="button">Export CSV  </button>
+        <button class="editing" id="toggleDeleteBtn" type="button" >Enable Editing</button>
+        <h1> Letter Registration</h1>
+
+        <div class="form">
+            <div>
+                <label for="fromWhom">From Whom Received</label> <br>
+                <input id="fromWhom" type="text" placeholder="From....." required>
+            </div>
+            <div>
+                <label for="letterCount"> No. of Letter </label> <br>
+                <input id="letterCount" type="number" step="1" value="1" min="1" required>
+            </div>
+        </div>
+
+        <div class="num">
+            <div>
+                <label for="companyName">Company Name</label> <br>
+                <input id="companyName" type="text" placeholder="Enter your company name" required>
+            </div>
+            <div>
+                <label for="personName"> Person Name</label> <br>
+                <input id="personName" type="text" placeholder="Enter the receiver's name" required>
+            </div>
+             <div>
+                <label for="phone">Phone Number</label> <br>
+                <input id="phone" type="tel" id="phone" placeholder="Enter your number" required>
+            </div>
+        </div>
+
+        <button class="clock-in" id="clockInBtn" onclick="handleClockIn()"> Clock In</button>
+
+        <h2>Letter's Record</h2>
+        <table id="recordsTable">
+            <thead>
+                <tr>
+                <th>From Whom Received</th>
+                <th>No. of Letter</th>
+                <th>Company Name</th>
+                <th>Person Name</th>
+                <th>Phone Number</th>
+                <th>Time-In</th>
+                <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="recordsBody" >
+                <tr><td colspan="7"> No record yet.</td></tr>
+            </tbody>
+        </table>
+
+        <select id="daySelector"></select>
+    </form>
+    <script src="../javascript/script.js"></script>
+    <script src="../javascript/letters.js"></script>
+</body>
+</html>

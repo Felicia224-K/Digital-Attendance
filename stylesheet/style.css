@@ -1,0 +1,100 @@
+body {
+  background-image: url(../GIISDEC-LOGO.jpg );
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:rgb(62, 94, 14);
+  padding: 1rem;
+}
+
+.logo {
+  text-decoration: none;
+  font-size: 1.5rem;
+  color:blACK;
+  text-align:center;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+}
+
+.nav-links li a:hover {
+  background-color: #575757;
+}
+
+.hamburger {
+  display: none; 
+  cursor: pointer;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 200px;
+    position: absolute;
+    top: 60px; 
+    left:500px;
+    border-radius:10px;
+    background-color: rgb(62, 94, 14);
+  }
+
+  .nav-links.active {
+    display: flex; 
+  }
+
+  .nav-links li {
+    text-align: center;
+  }
+
+  .hamburger {
+    display: block; 
+  }
+}
+
+
+button {
+    width: 400px;
+    height:150px;
+    font-size:80px;
+    border:none;
+    border-radius:20px;
+    background-color: rgb(251, 250, 250);
+    box-shadow: 6px 4px 10px black;
+    margin:20px;
+   
+}
+button:hover {
+    background-color: teal;
+    color:white;
+}
+
+main {
+    width:500px;
+    margin-left: auto;
+    margin-right: auto;
+}

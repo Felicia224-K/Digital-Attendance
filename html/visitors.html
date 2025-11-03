@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VISITORS</title>
+    <link rel="stylesheet" href="../stylesheet/visitors.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">Ghana Integrated Iron and Steel Development Corporation</a>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="workers.html">Workers</a></li>
+            <li><a href="visitors.html">Visitors</a></li>
+            <li><a href="letters.html">Letters</a></li>
+        </ul>
+    </nav>
+    <form id="visitorsForm" onsubmit="return false;">
+        <button class="cvs" id="exportCsvBtn" type="button">Export CSV  </button>
+        <button class="editing" id="toggleDeleteBtn" type="button" >Enable Editing</button>
+        <h2>Visitors Registration</h2>
+        <div class="name">
+            <div>
+                <label for="visitorName"> Full Name</label> <br>
+                <input id="visitorName" type="text" placeholder="Enter full name" required>
+            </div>
+            <div>
+                <label for="companyName">Company Name</label> <br>
+                <input id="companyName" type="text" placeholder="Enter your company name" required>
+            </div>
+        </div>
+        <div class="per">
+            <div>
+                <label for="personToVisit"> Person to Visit</label> <br>
+                <input id="personToVisit" type="text" placeholder="e.g, HR, CEO, Deputy CEO,..." required>
+            </div>
+            <div>
+                <label for="contactNumber">Contact Number</label> <br>
+                <input id="contactNumber" type="tel" placeholder="e.g., 05 00 80 94 57" required>
+            </div>
+        </div>
+        <button id="clockInBtn" class="clock-in" onclick="handleClockIn()">Clock In</button> <br>
+
+        <h2 class="all">Visitor's Record</h2>
+
+        <table id="recordsTable">
+            <thead>
+                <tr>
+                <th>Name</th>
+                <th>Phone Number</th>
+                <th>Company Name</th>
+                <th>Person Visiting</th>
+                <th>Time-In</th>
+                <th>Time-Out</th>
+                <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="recordsBody">
+                <tr><td colspan="7">No records yet.</td></tr>
+            </tbody>
+        </table>
+
+        <select id="daySelector"></select>
+    </form>
+
+
+    <script src="../javascript/script.js"></script>
+    <script src="../javascript/visitors.js" ></script>
+</body>
+</html>
